@@ -4,6 +4,7 @@ import { Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
 const logoUrl = `${import.meta.env.BASE_URL}logo.png`;
+const brandLogoUrl = `${import.meta.env.BASE_URL}brand-logo.png`;
 
 export const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -33,10 +34,10 @@ export const Header = () => {
           {/* Left: System Status */}
           <div className="flex items-center gap-3">
             <a href="#home" className="md:hidden shrink-0" aria-label="Vaibhav Wazarkar home">
-              <img src={logoUrl} alt="" className="h-7 w-7 object-contain" />
+              <img src={brandLogoUrl} alt="" className="h-auto w-20 object-contain" />
             </a>
             <div className="status-indicator"></div>
-            <span className="text-text-secondary text-sm font-mono">
+            <span className="text-text-secondary text-xs font-mono md:text-sm">
               OPERATOR CONSOLE v1.0
             </span>
           </div>
@@ -82,7 +83,7 @@ export const Header = () => {
       <motion.nav
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        className={`fixed top-14 md:top-16 w-full md:w-[calc(100%-3rem)] md:max-w-7xl md:left-1/2 md:-translate-x-1/2 md:mt-3 md:rounded-2xl md:border ${!isOpen ? 'hidden md:block' : 'block'} bg-bg-secondary/90 border-b border-border-color backdrop-blur-xl z-40 shadow-2xl`}
+        className={`fixed top-24 md:top-16 w-full md:w-[calc(100%-3rem)] md:max-w-7xl md:left-1/2 md:-translate-x-1/2 md:mt-3 md:rounded-2xl md:border ${!isOpen ? 'hidden md:block' : 'block'} bg-bg-secondary/90 border-b border-border-color backdrop-blur-xl z-40 shadow-2xl`}
       >
         <div className="max-w-7xl mx-auto px-6 py-2 md:py-4">
           <div className="flex items-center justify-between">
