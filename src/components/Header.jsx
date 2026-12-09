@@ -3,6 +3,8 @@ import { SOCIAL_LINKS, NAVIGATION } from '../utils/constants';
 import { Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
+const logoUrl = `${import.meta.env.BASE_URL}logo.png`;
+
 export const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -30,6 +32,9 @@ export const Header = () => {
         <div className="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
           {/* Left: System Status */}
           <div className="flex items-center gap-3">
+            <a href="#home" className="md:hidden shrink-0" aria-label="Vaibhav Wazarkar home">
+              <img src={logoUrl} alt="" className="h-7 w-7 object-contain" />
+            </a>
             <div className="status-indicator"></div>
             <span className="text-text-secondary text-sm font-mono">
               OPERATOR CONSOLE v1.0
@@ -82,8 +87,8 @@ export const Header = () => {
         <div className="max-w-7xl mx-auto px-6 py-2 md:py-4">
           <div className="flex items-center justify-between">
             {/* Logo */}
-            <a href="#home" className="hidden md:block font-mono font-bold text-2xl text-accent-green">
-              VW
+            <a href="#home" className="hidden md:block shrink-0" aria-label="Vaibhav Wazarkar home">
+              <img src={logoUrl} alt="" className="h-10 w-10 object-contain" />
             </a>
 
             {/* Desktop Navigation */}
