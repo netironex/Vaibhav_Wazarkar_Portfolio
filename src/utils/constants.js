@@ -287,11 +287,11 @@ export const RESUME_DATA = {
 
 // Navigation structure
 export const NAVIGATION = [
-  { name: 'About', href: '/#home', icon: 'User' },
-  { name: 'Portfolio', href: '/#portfolio', icon: 'Grid3X3' },
-  { name: 'Resume', href: '/#resume', icon: 'FileText' },
-  { name: 'Skills', href: '/#skills', icon: 'Zap' },
-  { name: 'Contact', href: '/#contact', icon: 'Mail' },
+  { name: 'About', href: '#home', icon: 'User' },
+  { name: 'Portfolio', href: '#portfolio', icon: 'Grid3X3' },
+  { name: 'Resume', href: '#resume', icon: 'FileText' },
+  { name: 'Skills', href: '#skills', icon: 'Zap' },
+  { name: 'Contact', href: '#contact', icon: 'Mail' },
 ];
 
 // Social Links
