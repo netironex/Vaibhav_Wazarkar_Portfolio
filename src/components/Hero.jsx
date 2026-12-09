@@ -16,7 +16,7 @@ export const Hero = () => {
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
-            className="order-2 lg:order-1"
+            className="order-1 lg:order-1"
           >
             <div className="flex items-center gap-3 mb-7 text-xs font-mono text-text-secondary">
               <span className="text-accent-green">01</span>
@@ -59,6 +59,12 @@ export const Hero = () => {
             >
               {RESUME_DATA.tagline}
             </motion.p>
+
+            <img
+              src={`${import.meta.env.BASE_URL}brand-logo.png`}
+              alt="Vaibhav Wazarkar, Cloud and DevSecOps"
+              className="mb-8 h-auto w-full max-w-[13rem] object-contain drop-shadow-[0_0_32px_rgba(0,191,255,0.16)] lg:hidden"
+            />
 
             {/* Experience & Stats */}
             <motion.div
@@ -113,12 +119,12 @@ export const Hero = () => {
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.4, duration: 0.8 }}
-            className="flex items-center justify-center order-1 lg:order-2"
+            className="hidden items-center justify-center order-2 lg:flex"
           >
             <img
               src={`${import.meta.env.BASE_URL}brand-logo.png`}
               alt="Vaibhav Wazarkar, Cloud and DevSecOps"
-              className="h-auto w-full max-w-[18rem] object-contain drop-shadow-[0_0_40px_rgba(0,191,255,0.16)] lg:max-w-xl"
+              className="h-auto w-full max-w-md object-contain drop-shadow-[0_0_40px_rgba(0,191,255,0.16)]"
             />
           </motion.div>
         </div>
