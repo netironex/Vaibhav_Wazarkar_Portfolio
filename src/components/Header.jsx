@@ -3,8 +3,7 @@ import { SOCIAL_LINKS, NAVIGATION } from '../utils/constants';
 import { Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
-const logoUrl = `${import.meta.env.BASE_URL}logo.png`;
-const brandLogoUrl = `${import.meta.env.BASE_URL}brand-logo.png`;
+const logoUrl = `${import.meta.env.BASE_URL}vaibhav-logo.webp`;
 
 export const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -33,8 +32,16 @@ export const Header = () => {
         <div className="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
           {/* Left: System Status */}
           <div className="flex items-center gap-3">
-            <a href="#home" className="md:hidden shrink-0" aria-label="Vaibhav Wazarkar home">
-              <img src={brandLogoUrl} alt="" className="h-auto w-20 object-contain" />
+            <a href="#home" className="shrink-0 md:hidden" aria-label="Vaibhav Wazarkar home">
+              <img
+                src={logoUrl}
+                alt="Vaibhav Wazarkar - Cloud and DevSecOps"
+                width="112"
+                height="98"
+                decoding="async"
+                fetchPriority="high"
+                className="h-10 w-16 object-contain"
+              />
             </a>
             <div className="status-indicator"></div>
             <span className="text-text-secondary text-xs font-mono md:text-sm">
@@ -89,7 +96,15 @@ export const Header = () => {
           <div className="flex items-center justify-between">
             {/* Logo */}
             <a href="#home" className="hidden md:block shrink-0" aria-label="Vaibhav Wazarkar home">
-              <img src={logoUrl} alt="" className="h-10 w-10 object-contain" />
+              <img
+                src={logoUrl}
+                alt="Vaibhav Wazarkar - Cloud and DevSecOps"
+                width="112"
+                height="98"
+                decoding="async"
+                fetchPriority="high"
+                className="h-12 w-36 object-contain"
+              />
             </a>
 
             {/* Desktop Navigation */}
